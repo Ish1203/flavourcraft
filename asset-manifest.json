@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/flavourcraft/static/css/main.29288632.css",
+    "main.js": "/flavourcraft/static/js/main.253f4380.js",
+    "index.html": "/flavourcraft/index.html",
+    "main.29288632.css.map": "/flavourcraft/static/css/main.29288632.css.map",
+    "main.253f4380.js.map": "/flavourcraft/static/js/main.253f4380.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.29288632.css",
+    "static/js/main.253f4380.js"
+  ]
+}
