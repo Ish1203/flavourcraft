@@ -1,0 +1,15 @@
+:root {
+  --cream: #faf6f0;
+  --warm: #f5ede0;
+  --card: #fffdf9;
+  --red: #c0392b;
+  --red2: #e74c3c;
+  --green: #2d6a4f;
+  --text: #1a1a1a;
+  --muted: #6b5e52;
+  --border: #e8ddd4;
+  --shadow: 0 4px 24px rgba(0,0,0,0.08);
+  --shadow-hover: 0 12px 40px rgba(0,0,0,0.13);
+  --radius: 16px;
+  --radius-lg: 24px;
+}
